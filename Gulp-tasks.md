@@ -12,6 +12,7 @@ Serve the application in production mode
  - Compile all `*.ts`
  - Run SystemJS Builder to bundle the `app/boot.js` into `build/app/boot.js` and **uglify** it
  - Bundle all bower dependencies into one file and **minifyCss**/**uglify** it
+ - Copy fonts in bower dependencies to build folder
  - Remove unused script reference since it's already bundled in `build/app/boot.js`
  - Copy all `*.html` in `app` folder, then start `live-server`.   
 
