@@ -1,4 +1,5 @@
 # Gulp tasks
+You can find all the task in `tasks` folder for more detail.
 
 ## Serve
 `gulp` or `gulp serve-dev`   
@@ -18,14 +19,6 @@ Serve the application in production mode
  - Remove unused script reference since it's already bundled in `build/app/boot.js`
  - Copy all `*.html` in `app` folder, then start `live-server`.   
 
-
-## Build
-`gulp build-sjs`   
-Create application production bundle, same as `gulp serve-build` but only create the bundle, no `live-server`
-
-`gulp build-assets`   
-Prepare assets minification. Get called by `gulp build-sjs`.   
-
 ## TypeScript
 > All compilation generates sourcemaps using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)   
 
@@ -38,6 +31,29 @@ Compile all TypeScript files in `app` folder (except `*.spec.ts` files)
 `gulp tsc-spec`   
 Compile all TypeScript spec files in `app` folder
 and `test-helper` folder
+
+## Test
+`gulp test`   
+Default to call `gulp unit-test`.   
+
+`gulp unit-test`   
+Run the unit test task:   
+ 1. Compile all typescripts
+ 2. Start Karma server
+ 3. Generate JSON for remap (the coverage is still in transpiled Javacript, so we need to remap it back to TypeScript)
+ 4. Remap the coverage using [remap-istanbul](https://github.com/SitePen/remap-istanbul) and produces:
+   - HTML report
+   - LCOV.info
+   - JSON
+   The coverage has been transformed into TypeScript
+
+## Build
+`gulp build-sjs`   
+Create application production bundle, same as `gulp serve-build` but only create the bundle, no `live-server`
+
+`gulp build-assets`   
+Prepare assets minification. Get called by `gulp build-sjs`.   
+
 
 ## Clean
 `gulp clean`   
@@ -57,4 +73,3 @@ Clean only all compiled TS in `app` folder
 
 `gulp clean-ts-spec`   
 Clean only all compiled spec TS and `test-helpers` folder
-
