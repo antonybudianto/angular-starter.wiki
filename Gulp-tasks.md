@@ -48,7 +48,7 @@ Default to call `gulp unit-test`.
 
 ### `gulp unit-test`   
 Run the unit test task:   
- 1. Compile all typescripts
+ 1. Lint and Compile all typescripts
  2. Start Karma server
  3. Generate JSON for remap (the coverage is still in transpiled Javacript, so we need to remap it back to TypeScript)
  4. Remap the coverage using [remap-istanbul](https://github.com/SitePen/remap-istanbul) and produces:
