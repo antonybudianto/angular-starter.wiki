@@ -1,6 +1,7 @@
 # TODO
 Here are some TODOs to improve the starter:
 - [x] TS Lint
-- [ ] CSS Nano
+- [x] CSS Nano
+- [x] HTML Min
 - [ ] TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
 - [ ] E2E Testing using Protractor
