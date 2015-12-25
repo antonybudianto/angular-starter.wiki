@@ -2,6 +2,7 @@
 ```
 /
 /app
+/assets
 /tasks
 /test-helpers
 /build *
@@ -34,6 +35,9 @@ This folder contains all your Angular 2 application file, like component, direct
 You also store your unit test file (*.spec.ts) in this folder, it's up to you whether you want to store it side-by-side or inside `/app/test` folder as long as:
 - It's inside `/app` folder
 - Have `.spec.ts` extension
+
+## `/assets`
+This folder contains all your static assets like stylesheets, fonts, images, and etc. The starter comes with SASS support, so store your stylesheets in `*.scss` format within `/assets/styles` folder and you can compile it using `gulp sass` and the file will be watched during serve.   
 
 ## `/tasks`
 This folder contains all gulp task files, here are the included task files:
