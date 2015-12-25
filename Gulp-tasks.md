@@ -32,6 +32,16 @@ Compile all TypeScript files in `app` folder (except `*.spec.ts` files)
 Compile all TypeScript spec files in `app` folder
 and `test-helper` folder
 
+### `gulp tslint`
+Run all tslint tasks.
+
+### `gulp tslint-app`
+Lint all TypeScript files in `app` folder (except `*.spec.ts` files)
+
+### `gulp tslint-spec`   
+Lint all TypeScript spec files in `app` folder
+and `test-helper` folder
+
 ## Test
 ### `gulp test`   
 Default to call `gulp unit-test`.   
