@@ -21,6 +21,7 @@ The root of this starter contains many configuration files and have the main `in
   - `gulp.config.js`
 - TS files
   - `tsconfig.json`
+  - `tslint.json`
 - Other files
   - `bower.json`
   - `package.json`
