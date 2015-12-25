@@ -30,7 +30,7 @@ This folder contains all gulp task files, here are the included task files:
 - `serve.js`
 - `test.js`
 - `typescript.js`   
-The task file's purpose reflects to their own name. You can also add new task file in this folder.
+The file name reflects to its purpose. You can also add new task file in this folder and you can use it right away.
 
 ## `/test-helpers`
 This folder can be used to store test-related helper file like:
