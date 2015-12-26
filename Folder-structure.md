@@ -55,8 +55,8 @@ This folder can be used to store test-related helper file like:
 - Mock-data files
 - Other test related helpers
 
-> Store the file with `*.ts` extension, and you can also store it within a folder too 
-> example: `/test-helpers/mock-data/user.ts`
+> Store the file with `*.ts` extension, and you can also store it within a folder too   
+> **Example:** `/test-helpers/mock-data/user.ts`
 
 ## `/build`
 This folder is created when running build-related tasks, contains:
@@ -65,7 +65,7 @@ This folder is created when running build-related tasks, contains:
 - `/fonts`
 - `index.html`
 
-You can use this build folder for production when Angular 2 is final released.
+You can use this build folder for production when Angular 2 is **final-released**.
 
 ## `/report`
 This folder is created when running test-related tasks, contains:
