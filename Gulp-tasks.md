@@ -68,8 +68,11 @@ Run the unit test task:
    The coverage has been transformed into TypeScript
 
 ## Build
+### `gulp build`
+Default to call `gulp build-sjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no `live-server`
+
 ### `gulp build-sjs`   
-Create application production bundle, same as `gulp serve-build` but only create the bundle, no `live-server`
+Create application production bundle using [SystemJS Builder](https://github.com/systemjs/builder)
 
 ### `gulp build-assets`   
 Prepare assets minification. Get called by `gulp build-sjs`.   
