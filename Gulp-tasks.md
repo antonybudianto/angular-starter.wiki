@@ -1,6 +1,14 @@
 # Gulp tasks
 You can find all the task in `tasks` folder for more detail.
 
+## Table of content
+* [Serve](#serve)
+* [SASS](#sass)
+* [TypeScript](#typescript)
+* [Test](#test)
+* [Build](#build)
+* [Clean](#clean)
+
 ## Serve
 ### `gulp` or `gulp serve-dev`   
 Serve the application in development mode
