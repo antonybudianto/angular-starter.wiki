@@ -1,5 +1,4 @@
-# Gulp tasks
-You can find all the task in `tasks` folder for more detail.
+> You can find all the task in `tasks` folder for more detail.
 
 ## Table of content
 * [Serve](#serve)
