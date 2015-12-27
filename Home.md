@@ -32,7 +32,7 @@ Done, no need to add `<link href=..` or `<script src=..` references manually! :c
 ### Testing...
 Now you want to do unit **testing**, just create the spec file within `/app` folder with `*.spec.ts` format.   
    You may want to create a mock data or Jasmine custom matcher, create the file in `/test-helpers` folder with    `*.ts` format.   
-   Run your test with `gulp test` and enjoy the coverage in TypeScript in `/report` folder. :smile: 
+   Run your test with `gulp test` and enjoy the coverage in TypeScript inside `/report` folder. :smile: 
    
 
 ### I'm ready for production! (finally... :sob: )
