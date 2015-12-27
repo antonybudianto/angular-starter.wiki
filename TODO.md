@@ -1,4 +1,3 @@
-# TODO
 Here are some TODOs to improve the starter:
 - [x] TS Lint
 - [x] CSS Nano
