@@ -35,7 +35,8 @@ Now you want to do unit **testing**, just create the spec file within `/app` fol
    Run your test with `gulp test` and enjoy the coverage in TypeScript. :smile: 
 
 ### I'm ready for production! (finally... :sob: )
-Ready for **production**? Just run `gulp build` and it'll run your test, if it passed, it'll continue to create the bundle, you can see the result in `/build` folder. :tada:  
+Ready for **production**? Just run `gulp build` and it'll run your test, if it passed, it'll continue to create the bundle, you can see the result in `/build` folder.   
+You can also serve the build by running `gulp serve-build` and in a moment, you can enjoy your build result in your browser! :tada:  
 
 ### Coverage
 You may want to update your **coverage** with [Coveralls.io](https://coveralls.io/) and you will need the `lcov.info` file. Don't worry, it's already generated inside `/report/remap` folder :sunglasses: 
