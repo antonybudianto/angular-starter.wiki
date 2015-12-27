@@ -18,7 +18,8 @@ This starter contains almost everything you need to start developing [Angular 2]
 You may **start** by running `gulp` (default to `gulp serve-dev`) and it'll start the local server and popup a browser and you're basically ready for development!    
    There will be 2 watches at this time:
    * TypeScript (compile changed `*.ts` file, then reload)
-   * SASS (compile changed `*.scss` file, then reload)
+   * SASS (compile changed `*.scss` file, then reload)   
+
 Whatever file you change, the browser will reload automatically! :+1: 
 
 ### Let's commit, but... many compiled files!
