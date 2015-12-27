@@ -1,4 +1,5 @@
 # Welcome to Angular 2 Starter Wiki!
+## Overview
 This starter contains almost everything you need to start developing [Angular 2](https://angular.io/): 
 * [TypeScript](http://www.typescriptlang.org/) for the base language
 * [Gulp](http://gulpjs.com/) for workflow (from *serve*, *watch*, *compile*, *test* to *build*)
