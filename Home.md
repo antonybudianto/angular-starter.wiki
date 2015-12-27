@@ -24,3 +24,4 @@ This starter contains almost everything you need to start developing [Angular 2]
    You may want to create a mock data or Jasmine custom matcher, create the file in `/test-helpers` folder with    `*.ts` format.   
    Run your test with `gulp test`
 4. Ready for **production**? Just run `gulp build` and it'll run your test, if it passed, it'll continue to create the bundle, you can see the result in `/build` folder :+1: .
+5. You may want to update your coverage with [Coveralls.io](https://coveralls.io/) and you will need the `lcov.info` file. Don't worry, it's already generated inside `/report/remap/` folder :sunglasses: 
