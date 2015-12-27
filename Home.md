@@ -16,12 +16,12 @@ This starter contains almost everything you need to start developing [Angular 2]
 ## Simple Workflow
 1. You may **start** by running `gulp` (default to `gulp serve-dev`) and it'll start the local server and popup a browser and you're basically ready for development!    
    There will be 2 watches at this time:
-   * TypeScript (compile changed `*.ts`, then reload)
-   * SASS (compile changed `*.scss`, then reload)
+   * TypeScript (compile changed `*.ts` file, then reload)
+   * SASS (compile changed `*.scss` file, then reload)
 2. As you code, you may want to **commit** your work to VCS, and you need to clean up the compiled files before that.   
    Just run `gulp clean` and you're ready to commit your work :smile: 
 3. Now you want to do unit **testing**, just create the spec file within `/app` folder with `*.spec.ts` format.   
    You may want to create a mock data or Jasmine custom matcher, create the file in `/test-helpers` folder with    `*.ts` format.   
    Run your test with `gulp test`
 4. Ready for **production**? Just run `gulp build` and it'll run your test, if it passed, it'll continue to create the bundle, you can see the result in `/build` folder :+1: .
-5. You may want to update your coverage with [Coveralls.io](https://coveralls.io/) and you will need the `lcov.info` file. Don't worry, it's already generated inside `/report/remap/` folder :sunglasses: 
+5. You may want to update your coverage with [Coveralls.io](https://coveralls.io/) and you will need the `lcov.info` file. Don't worry, it's already generated inside `/report/remap` folder :sunglasses: 
