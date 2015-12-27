@@ -14,7 +14,7 @@ This starter contains almost everything you need to start developing [Angular 2]
 * [SystemJS Builder](https://github.com/systemjs/builder) for module bundling in production
 
 ## Simple Workflow
-### Getting started...
+### Getting started... 
 You may **start** by running `gulp` (default to `gulp serve-dev`) and it'll start the local server and popup a browser and you're basically ready for development!    
    There will be 2 watches at this time:
    * TypeScript (compile changed `*.ts` file, then reload)
@@ -34,7 +34,6 @@ Now you want to do unit **testing**, just create the spec file within `/app` fol
    You may want to create a mock data or Jasmine custom matcher, create the file in `/test-helpers` folder with    `*.ts` format.   
    Run your test with `gulp test` and enjoy the coverage in TypeScript inside `/report` folder. :smile: 
    
-
 ### I'm ready for production! (finally... :sob: )
 Ready for **production**? Just run `gulp build` and it'll run your test, if it passed, it'll continue to create the bundle, you can see the result in `/build` folder.   
 You can also serve the build by running `gulp serve-build` and in a moment, you can enjoy your build result in your browser! :tada:  
