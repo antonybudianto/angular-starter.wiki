@@ -1,4 +1,3 @@
-# Folder structure
 >
 [/ or root](#-or-root)   
 [/app](#app)   
