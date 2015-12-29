@@ -36,7 +36,9 @@ You also store your unit test file `*.spec.ts` in this folder, it's up to you wh
 - Have `.spec.ts` extension
 
 ## `/assets`
-This folder contains all your static assets like stylesheets, fonts, images, and etc. The starter comes with [SASS](http://sass-lang.com/) support, just store your stylesheets in `*.scss` format in `/assets/styles` folder and you can compile them by running `gulp sass` or watch them by running `gulp watch-sass`.
+This folder contains all your static assets like stylesheets, fonts, images, and etc. The starter comes with [SASS](http://sass-lang.com/) support, just store your stylesheets in `*.scss` format in `/assets/styles` folder 
+then **import** them in `main.scss` file.   
+You can compile them by running `gulp sass` or watch them by running `gulp watch-sass`.
 
 ## `/tasks`
 This folder contains all gulp task files, here are the included task files:
