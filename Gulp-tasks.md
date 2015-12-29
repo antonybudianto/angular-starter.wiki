@@ -28,7 +28,7 @@ Serve the application in production mode
 
 ## SASS
 ### `gulp sass`
-Compile all SASS files `*.scss` in `assets/styles` folder
+Compile `main.scss` file in `assets/styles` folder, you can add new `*.scss` file and import them in `main.scss`
 
 ### `gulp watch-sass`
 Watch all SASS files `*.scss` in `assets/styles` folder, the changed file will be recompiled
