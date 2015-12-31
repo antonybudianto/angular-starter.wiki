@@ -3,8 +3,8 @@ Here are some TODOs to improve the starter:
 - [x] CSS Nano
 - [x] Global CSS using SASS
 - [ ] Implement JSPM :star2: (no more hard mapping)
-- [ ] Copy images, fonts to build/assets
+- [x] Copy images, fonts to build/assets
 - [ ] Follow up async unit testing bug
 - [ ] Coverage (depend on ^)
-- [ ] TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
+- [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
 - [ ] E2E Testing using Protractor
