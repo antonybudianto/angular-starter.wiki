@@ -2,7 +2,7 @@ Here are some TODOs to improve the starter:
 - [x] TS Lint
 - [x] CSS Nano
 - [x] Global CSS using SASS
-- [ ] Implement JSPM :star2: (no more hard mapping)
+- [ ] Implement JSPM
 - [x] Copy images, fonts to build/assets
 - [ ] Follow up async unit testing bug
 - [ ] Coverage (depend on ^)
