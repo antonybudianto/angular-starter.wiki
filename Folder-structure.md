@@ -61,7 +61,7 @@ This folder can be used to store test-related helper file like:
 - Other test related helpers
 
 > Store the file with `*.ts` extension, and you can also store it within a folder too   
-> **Example:** `/test-helpers/mock-data/user.ts`
+> **Example:** `/test/test-helpers/mock-data/user.ts`
 
 ## `/build`
 This folder is created when running build-related tasks, contains:
