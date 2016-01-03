@@ -45,8 +45,12 @@ Watch all TypeScript files, the changed file will be recompiled
 ### `gulp tsc-app`   
 Compile all TypeScript files in `app` folder (except `*.spec.ts` files)
 
-### `gulp tsc-spec`   
+### `gulp tsc-unit`   
 Compile all TypeScript spec files in `app` folder
+and `test-helper` folder
+
+### `gulp tsc-e2e`   
+Compile all TypeScript spec files in `test/e2e` folder
 and `test-helper` folder
 
 ### `gulp tslint`
@@ -55,8 +59,12 @@ Run all tslint tasks.
 ### `gulp tslint-app`
 Lint all TypeScript files in `app` folder (except `*.spec.ts` files)
 
-### `gulp tslint-spec`   
+### `gulp tslint-unit`   
 Lint all TypeScript spec files in `app` folder
+and `test-helper` folder
+
+### `gulp tslint-e2e`   
+Lint all TypeScript spec files in `test/e2e` folder
 and `test-helper` folder
 
 ## Test
