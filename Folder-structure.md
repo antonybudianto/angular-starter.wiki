@@ -3,7 +3,7 @@
 [/app](#app)   
 [/assets](#assets)   
 [/tasks](#tasks)   
-[/test-helpers](#test-helpers)   
+[/test](#test)   
 [/build :star:](#build)    
 [/report :star:](#report)   
 [/node_modules :star:](#node_modules)    
@@ -50,7 +50,11 @@ This folder contains all gulp task files, here are the included task files:
 
 The file name reflects to its purpose. You can also add new task file in this folder and you can use it right away.
 
-## `/test-helpers`
+## `/test`
+### `/test/e2e`
+This folder contains your end-to-end (E2E) spec files `*.spec.ts`.
+
+### `/test/test-helpers`
 This folder can be used to store test-related helper file like:
 - Custom matcher for [Jasmine](http://jasmine.github.io/)
 - Mock-data files
