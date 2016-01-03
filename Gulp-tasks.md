@@ -112,5 +112,5 @@ Run all cleaning TS tasks
 ### `gulp clean-ts-app`   
 Clean only all compiled TS in `app` folder   
 
-### `gulp clean-ts-spec`   
-Clean only all compiled spec TS and `test-helpers` folder
+### `gulp clean-ts-test`   
+Clean only all compiled spec TS and in `app`, `test/e2e`, and `test-helpers` folder
