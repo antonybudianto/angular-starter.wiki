@@ -2,7 +2,7 @@ Here are some TODOs to improve the starter:
 - [x] TS Lint
 - [x] CSS Nano
 - [x] Global CSS using SASS
-- [ ] Implement JSPM
+- [ ] Update SystemJS Builder, [wip](https://github.com/systemjs/builder/pull/442)
 - [x] Copy images, fonts to build/assets
 - [ ] Follow up async unit testing bug, [#5662](https://github.com/angular/angular/issues/5662)
 - [ ] Coverage (depend on ^)
