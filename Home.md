@@ -1,7 +1,7 @@
 # Welcome to Angular 2 Starter Wiki!
 ## Simple Workflow
 ### Getting started... 
-You may **start** by running `gulp` (default to `gulp serve-dev`) and it'll start the local server and popup a browser and you're basically ready for development!    
+You may **start** by running `gulp` (default to `gulp serve-dev`). It'll start the local web server, popup a browser and you're ready for development!    
    There will be 2 watches at this time:
    * TypeScript (compile changed `*.ts` file, then reload)
    * SASS (compile changed `*.scss` file, then reload)   
