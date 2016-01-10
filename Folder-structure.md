@@ -13,7 +13,8 @@
 
 ## `/` or `root`
 The root of this starter contains many configuration files and have the main `index.html` file.   
-- Karma files
+- Testing files
+  - `protractor.conf.js`
   - `karma.conf.js`
   - `karma-test-shim.js` (Credits to Julie Ralph for her [ng2-test-seed](https://github.com/juliemr/ng2-test-seed), I modified it to suit Angular 2 Beta and spec file regex)
 - Gulp files
