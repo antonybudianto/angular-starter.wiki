@@ -52,12 +52,13 @@ The file name reflects to its purpose. You can also add new task file in this fo
 
 ## `/test`
 ### `/test/e2e`
-This folder contains your end-to-end (E2E) spec files `*.spec.ts`.
+This folder contains your end-to-end (E2E) spec files `*.spec.ts` and page object files `*.ts`.
 
 ### `/test/test-helpers`
 This folder can be used to store test-related helper file like:
 - Custom matcher for [Jasmine](http://jasmine.github.io/)
 - Mock-data files
+- 3rd party TypeScript typings `*.d.ts`
 - Other test related helpers
 
 > Store the file with `*.ts` extension, and you can also store it within a folder too   
