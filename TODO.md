@@ -5,7 +5,7 @@ Here are some TODOs to improve the starter:
 - [x] E2E Testing using Protractor
 - [x] Copy images, fonts to build/assets
 - [ ] Test TDD Mode
-- [ ] Update SystemJS Builder, [**on hold**](https://github.com/systemjs/builder/issues/453) 
+- [x] Update SystemJS Builder
 - [ ] Follow up minification [issue](https://github.com/angular/angular/issues/6366) in **beta.1**, use `mangle: false` temporarily
 - [ ] Follow up async unit testing bug, [#5662](https://github.com/angular/angular/issues/5662)
 - [ ] Coverage (depends on ^)
