@@ -33,8 +33,10 @@ Compile `main.scss` file in `assets/styles` folder, you can add new `*.scss` fil
 ### `gulp watch-sass`
 Watch all SASS files `*.scss` in `assets/styles` folder, the changed file will be recompiled
 
-## TypeScript
-> All compilation generates sourcemaps using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)   
+## TypeScript 
+> All compilation will:
+> - generate sourcemaps using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)
+> - trigger `tslint` and won't compile if it's failed (unless you're using `gulp watch-ts`)
 
 ### `gulp tsc`   
 Run all TSC tasks.   
