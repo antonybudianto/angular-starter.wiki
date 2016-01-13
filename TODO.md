@@ -1,5 +1,5 @@
 Here are some TODOs to improve the starter:
-- [x] TSLint
+- [ ] TSLint in CompileTS
 - [x] CSS Nano
 - [x] Global CSS using SASS
 - [x] E2E Testing using Protractor
