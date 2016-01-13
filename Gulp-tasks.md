@@ -43,6 +43,7 @@ Run all TSC tasks.
 
 ### `gulp watch-ts`
 Watch all TypeScript files, the changed file will be recompiled
+> **Warning!** The watch process may get killed if **compilation fails**, but it won't be killed if `tslint` fails but will **report the errors**.
 
 ### `gulp tsc-app`   
 Compile all TypeScript files in `app` folder (except `*.spec.ts` files)
