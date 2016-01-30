@@ -1,13 +1,14 @@
 Here are some TODOs to improve the starter:
+- [ ] Test TDD Mode
+- [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
+- [ ] Unit test 100%
 - [x] TSLint in CompileTS
 - [x] CSS Nano
 - [x] Global CSS using SASS
 - [x] E2E Testing using Protractor
 - [x] Copy images, fonts to build/assets
-- [ ] Test TDD Mode
 - [x] Gitignore compiled files
 - [x] Update SystemJS Builder
 - [x] Follow up minification [issue](https://github.com/angular/angular/issues/6366) in **beta.1**, use `mangle: false` temporarily
 - [x] Follow up async unit testing bug, [#5662](https://github.com/angular/angular/issues/5662)
 - [x] Coverage (depends on ^)
-- [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
