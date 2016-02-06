@@ -10,6 +10,7 @@ Whatever file you change, the browser will reload automatically! :+1:
 ### Let's commit, but... many compiled files!
 As you code, you may want to **commit** your work to VCS, and you need to clean up the compiled files before that.   
 Just run `gulp clean` and you're ready to commit your work :smile: 
+> Now compiled files are `git-ignored`, but make sure to clean too
 
 ### I want to add front-end libraries...
 Sometimes you may want to **add** another **front-end libraries**, just run `bower install <package-name>` like usual and update your `index.html` assets reference by running `gulp wiredep`.   
