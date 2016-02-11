@@ -3,4 +3,4 @@
 [![npm version](https://badge.fury.io/js/angular2.svg)](http://badge.fury.io/js/angular2)
 
 ## News
-Beta 3 have a zone.js tsd install, so I hold to update it until it's solved
+Beta 5 have this [issue](https://github.com/angular/angular/issues/7001) which block me from updating
