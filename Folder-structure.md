@@ -6,6 +6,7 @@
 [/test](#test)   
 [/build :star:](#build)    
 [/report :star:](#report)   
+[/typings :star:](#typings)   
 [/node_modules :star:](#node_modules)    
 [/bower_components :star:](#bower_components)    
 
@@ -85,8 +86,11 @@ This folder is created when running test-related tasks, contains:
 
 Folder `/report-json` is created first by karma-coverage and then use `coverage-final.json` to generate the whole `/remap` folder, which contains the coverage in TypeScript, thanks to [remap-istanbul](https://github.com/SitePen/remap-istanbul).
 
-## `node_modules`
+## `/typings`
+This folder contains all of your installed typings files `*.d.ts`, you can see all the typings reference in `typings/main.d.ts` file
+
+## `/node_modules`
 This folder is created when running `npm install` and contains downloaded packages listed in `package.json`
 
-## `bower_components`
+## `/bower_components`
 This folder is created when running `bower install` and contains downloaded packages listed in `bower.json`
