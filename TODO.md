@@ -2,7 +2,7 @@ Here are some TODOs to improve the starter:
 - [ ] Test TDD Mode
 - [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
 - [ ] Unit test 100%
-- [ ] Typings Manager
+- [ ] Typings Manager (in branch)
 - [ ] Example using 3rd party lib (lodash, moment)
 - [x] TSLint in CompileTS
 - [x] CSS Nano
