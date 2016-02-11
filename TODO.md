@@ -11,6 +11,6 @@ Here are some TODOs to improve the starter:
 - [x] Copy images, fonts to build/assets
 - [x] Gitignore compiled files
 - [x] Update SystemJS Builder
-- [x] Follow up minification [issue](https://github.com/angular/angular/issues/6366) in **beta.1**, use `mangle: false` temporarily
+- [ ] Follow up minification [issue](https://github.com/angular/angular/issues/6366) in **beta.1**, use `mangle: false` temporarily
 - [x] Follow up async unit testing bug, [#5662](https://github.com/angular/angular/issues/5662)
 - [x] Coverage (depends on ^)
