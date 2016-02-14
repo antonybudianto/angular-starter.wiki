@@ -1,5 +1,5 @@
 # Welcome to Angular 2 Starter Wiki!
-I will update the starter dependencies regularly to most stable version available 
+This wiki provides the basic knowledge about this starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## Angular 2 Update
 [![npm version](https://badge.fury.io/js/angular2.svg)](http://badge.fury.io/js/angular2)
