@@ -1,1 +1,1 @@
-Support this starter by giving stars, forks or pull requests! :smile: 
+Support this starter by giving stars, forks, or pull requests! :smile: 
