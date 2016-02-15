@@ -72,7 +72,7 @@ and `test-helper` folder
 
 ## Test
 ### `gulp test`   
-Default to call `gulp unit-test` but run the linting and `clean-report` before that.   
+Default to call `gulp unit-test` but does `clean-report` before that.   
 
 ### `gulp unit-test`   
 Run the unit test task:   
