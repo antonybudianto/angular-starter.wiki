@@ -6,4 +6,4 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## News
 Updated to Beta 7! Enjoy!   
-Now I used official `karma-runner/karma-phantomjs-launcher` to replace deprecated `gskachov/karma-phantomjs2-launcher` for headless browser testing.
+Now I used official [karma-runner/karma-phantomjs-launcher](https://github.com/karma-runner/karma-phantomjs-launcher/blob/master/CHANGELOG.md) to replace deprecated [gskachov/karma-phantomjs2-launcher](https://github.com/gskachkov/karma-phantomjs2-launcher) for headless browser testing.
