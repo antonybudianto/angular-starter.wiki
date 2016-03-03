@@ -5,6 +5,6 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 [![npm version](https://badge.fury.io/js/angular2.svg)](http://badge.fury.io/js/angular2)
 
 ## News
-- Beta 8 is coming soon!
+- Updated to Beta 8!
 - Now I used official [karma-runner/karma-phantomjs-launcher](https://github.com/karma-runner/karma-phantomjs-launcher/blob/master/CHANGELOG.md) to replace deprecated [gskachov/karma-phantomjs2-launcher](https://github.com/gskachkov/karma-phantomjs2-launcher) for headless browser testing.
 - Updated to TypeScript v1.8.2
