@@ -1,17 +1,6 @@
 Here are some TODOs to improve the starter:
+- [ ] Investigate JSPM
 - [ ] Investigate gulp template
 - [ ] Test watch Mode
-- [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)
-- [x] Unit test 100%
-- [x] Typings Manager
-- [ ] Example using 3rd party lib (lodash, moment)
-- [x] TSLint in CompileTS
-- [x] CSS Nano
-- [x] Global CSS using SASS
-- [x] E2E Testing using Protractor
-- [x] Copy images, fonts to build/assets
-- [x] Gitignore compiled files
-- [x] Update SystemJS Builder
+- [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue](https://github.com/Microsoft/TypeScript/issues/3364)party lib (lodash, moment)
 - [ ] Follow up minification [issue](https://github.com/angular/angular/issues/6366) in **beta.6**, use `mangle: false` temporarily
-- [x] Follow up async unit testing bug, [#5662](https://github.com/angular/angular/issues/5662)
-- [x] Coverage (depends on ^)
