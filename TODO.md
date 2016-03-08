@@ -1,5 +1,5 @@
 Here are some TODOs to improve the starter:
-- [ ] Investigate JSPM
+- [ ] Investigate JSPM [API](http://jspm.io/docs/api.html)
 - [ ] Investigate gulp template
 - [ ] Test watch Mode
 - [ ] Follow up TypeScript helper duplicates on multiple `*.ts` files, see [systemjs/builder issue](https://github.com/systemjs/builder/issues/178) and [typescript issue]  (https://github.com/Microsoft/TypeScript/issues/3364)
