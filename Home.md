@@ -6,4 +6,5 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## News
 - Updated to Beta 9!
+- New SystemJS config file for dev and build phase!
 - JSPM branch is now available! But I faced an issue where TSC cannot find typings in `jspm-packages`
