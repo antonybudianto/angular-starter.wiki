@@ -26,6 +26,7 @@ The root of this starter contains many configuration files and have the main `in
   - `tslint.json`
   - `typings.json`
 - Other files
+  - `systemjs.conf.js`
   - `bower.json`
   - `package.json`
   - `.travis.yml`
