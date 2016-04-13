@@ -6,6 +6,7 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## News
 - Beta 14 ready!
+- Soon I may use client-server structure and use browsersync for reload
 - For now, the build process will not mangle the code since there is [known issue](https://github.com/angular/angular/issues/6380) from angular2. I'll turn it on after it's resolved
 
 ## Preview
