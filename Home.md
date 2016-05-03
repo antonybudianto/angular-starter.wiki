@@ -3,6 +3,7 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## Angular 2 Update
 [![npm version](https://badge.fury.io/js/angular2.svg)](http://badge.fury.io/js/angular2)
+I will update to **RC** release this week!
 
 ## News
 - Beta 16 ready!
