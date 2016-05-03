@@ -11,9 +11,21 @@ As you code, you may want to **commit** your work to VCS, and you need to clean 
 Just run `gulp clean` and you're ready to commit your work :smile: 
 > Now compiled files are `git-ignored`, but make sure to clean too
 
-## I want to add front-end libraries...
-Sometimes you may want to **add** another **front-end libraries**, just run `bower install <package-name>` like usual and update your `index.html` assets reference by running `gulp wiredep`.   
-Done, no need to add `<link href=..` or `<script src=..` references manually! :cool: 
+## I want to add front-end packages...
+Now all front-end packages should be installed using [npm](https://www.npmjs.com/)
+### JavaScript/TypeScript packages
+- Follow this [instruction](https://github.com/antonybudianto/angular2-starter/wiki/FAQ/_edit#adding-new-js-libraries-like-lodash-etc-from-npm)
+
+### CSS packages
+- You can include the link references in `index.html` within `app:css` tag
+```html
+<!-- app:css -->
+<link rel="stylesheet" href="node_modules/.../main.css">
+<!-- endinject -->
+```
+
+### SASS packages
+- You can `@import` them in `assets/styles/main.scss`
 
 ## Testing...
 Now you want to do unit **testing**, just create the spec file within `/app` folder with `*.spec.ts` format.   
