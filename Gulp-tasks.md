@@ -11,7 +11,6 @@
 ## Serve
 ### `gulp` or `gulp serve-dev`   
 Serve the application in development mode
- - It'll auto-wire your bower dependencies to `index.html`
  - Compile all `*.ts` files
  - Start `live-server`, open up a browser, and watch for file changes
  - If `*.ts` file is changed, it'll recompile and refresh your browser.   
@@ -21,8 +20,7 @@ Serve the application in production mode
  - It'll cleanup previous build folder
  - Compile all `*.ts`
  - Run SystemJS Builder to bundle the `app/boot.js` into `build/app/boot.js` and **uglify** it
- - Bundle all bower dependencies into one file and **nanoCSS**/**uglify** it
- - Copy fonts in bower dependencies to build folder
+ - Copy fonts in node modules to build folder
  - Remove unused script reference since it's already bundled in `build/app/boot.js`
  - Copy all `*.html` in `app` folder, then start `live-server`.   
 
