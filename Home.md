@@ -2,7 +2,7 @@
 This wiki provides the basic knowledge about this starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## Angular 2 Update
-[![npm version](https://badge.fury.io/js/angular2.svg)](http://badge.fury.io/js/angular2)
+[![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore)
 
 ## News
 - Release Candidate (**2.0.0-rc.0**) ready!
