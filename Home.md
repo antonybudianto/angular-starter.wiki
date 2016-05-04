@@ -5,10 +5,11 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore)
 
 ## News
-- Release Candidate (**2.0.0-rc.0**) ready!
+- Release Candidate (**2.0.0-rc.1**) ready!
 - Drop support for bower, now all dependencies will be handled by [npm](https://www.npmjs.com/)
 - Added Node 6 support
-- Soon I may use client-server structure and use browsersync for reload
+- Added Browsersync support
+- Soon I may use client-server structure
 
 ## Preview
 <img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
