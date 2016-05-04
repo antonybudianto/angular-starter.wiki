@@ -13,3 +13,4 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## Preview
 <img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
+<img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
