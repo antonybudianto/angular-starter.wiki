@@ -6,6 +6,7 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 
 ## News
 - Codelyzer support is coming!
+- Will use SFX bundling soon
 - Release Candidate (**2.0.0-rc.1**) ready!
 - Drop support for bower, now all dependencies will be handled by [npm](https://www.npmjs.com/)
 - Added Node 6 support
