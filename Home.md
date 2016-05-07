@@ -5,9 +5,9 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore)
 
 ## News
-- Codelyzer support is coming!
-- Will use SFX bundling soon
 - Release Candidate (**2.0.0-rc.1**) ready!
+- Codelyzer integration ready!
+- Will use SFX bundling soon
 - Drop support for bower, now all dependencies will be handled by [npm](https://www.npmjs.com/)
 - Added Node 6 support
 - Added Browsersync support
