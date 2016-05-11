@@ -7,7 +7,7 @@ This wiki provides the basic knowledge about this starter, it's recommended to r
 ## News
 - Release Candidate (**2.0.0-rc.1**) ready!
 - Codelyzer integration ready!
-- Will use SFX bundling soon
+- Will use SFX bundling soon (include implicit enableProdMode call when bundling + dead-code removal)
 - Drop support for bower, now all dependencies will be handled by [npm](https://www.npmjs.com/)
 - Added Node 6 support
 - Added Browsersync support
