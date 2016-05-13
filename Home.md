@@ -1,5 +1,5 @@
 # Welcome to Angular 2 Starter Wiki!
-This wiki provides the basic knowledge about this starter, it's recommended to read all of them to know the starter structure and workflow.
+This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## Angular 2 Update
 [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore)
