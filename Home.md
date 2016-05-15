@@ -6,11 +6,12 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 
 ## News
 - Release Candidate (**2.0.0-rc.1**) ready!
-- Codelyzer integration ready!
-- Will use SFX bundling soon (include implicit enableProdMode call when bundling + dead-code removal)
-- Drop support for bower, now all dependencies will be handled by [npm](https://www.npmjs.com/)
-- Added Node 6 support
-- Added Browsersync support
+
+## Coming soon
+- Will use SFX bundling soon 
+- Implicit enableProdMode call when bundling + dead-code removal
+- Compile TypeScript files to `tmp` folder, now no messy folder anymore
+
 
 ## Preview
 <img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
