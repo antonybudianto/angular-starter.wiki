@@ -11,8 +11,3 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - Will use SFX bundling soon 
 - Implicit enableProdMode call when bundling + dead-code removal
 - Compile TypeScript files to `tmp` folder, now no messy folder anymore
-
-
-## Preview
-<img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
-<img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
