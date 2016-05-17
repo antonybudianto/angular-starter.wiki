@@ -2,7 +2,7 @@
 <img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
 
 ### Change your theme!
-> Using Bootswatch themes, thanks to @kennyhyun 
+> Using Bootswatch themes, thanks to [@kennyhyun](https://github.com/kennyhyun) 
 
 <img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
 
