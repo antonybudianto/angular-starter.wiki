@@ -2,7 +2,9 @@
 <img src="http://i.giphy.com/l2QZQYQ6i9TEHAvYI.gif" >
 
 ### Change your theme!
+> Using Bootswatch themes, thanks to @kennyhyun 
 <img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
 
 ### Used in [Angular Attack](https://www.angularattack.com) 2016
+> Also using Firebase packages easily!
 <img src="http://i.giphy.com/3oEjI3YVtpVR8HgzDi.gif">
