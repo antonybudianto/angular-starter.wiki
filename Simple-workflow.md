@@ -6,11 +6,6 @@ You may **start** by running `gulp` (default to `gulp serve-dev`). It'll start t
 
 Whatever file you change, the browser will reload automatically! :+1: 
 
-## Let's commit, but... many compiled files!
-As you code, you may want to **commit** your work to VCS, and you need to clean up the compiled files before that.   
-Just run `gulp clean` and you're ready to commit your work :smile: 
-> Now compiled files are `git-ignored`, but make sure to clean too
-
 ## I want to add front-end packages...
 Now all front-end packages should be installed using [npm](https://www.npmjs.com/)
 ### JavaScript/TypeScript packages
