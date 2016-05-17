@@ -4,5 +4,5 @@
 ### Change your theme!
 <img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
 
-### Used in Angular Attack 2016
+### Used in [Angular Attack](https://www.angularattack.com) 2016
 <img src="http://i.giphy.com/3oEjI3YVtpVR8HgzDi.gif">
