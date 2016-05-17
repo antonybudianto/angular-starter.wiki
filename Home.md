@@ -6,8 +6,10 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 
 ## News
 - Release Candidate (**2.0.0-rc.1**) ready!
+- SFX bundle ready!
+- Compiled TypeScript files (`*.js` and `*.map`) are now stored in `tmp` folder, no more messy folder 😍 
+- `enableProdMode` is now called in production bundle
+  - thanks to new build step ENV using SystemJS Builder
 
 ## Coming soon
-- Will use SFX bundling soon 
-- Implicit enableProdMode call when bundling + dead-code removal
-- Compile TypeScript files to `tmp` folder, now no messy folder anymore
+- Regular update
