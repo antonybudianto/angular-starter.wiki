@@ -13,7 +13,7 @@ Try to remove `/typings` folder and run `typings install`, this happens when run
 ### Adding new JS libraries like lodash, etc from npm
 - Just do `npm install --save <package-name>`
 - Look for the package typings and do `typings install <package-name> --save`, 
-  if it's ambient one, add `--ambient`
+  if it's global one, add `--global`
 - Then just import the package in your TypeScript file
 ```typescript
 // example
