@@ -7,6 +7,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 ## News
 - Release Candidate (**2.0.0-rc.1**) ready!
 - Introducing new dedicated [Angular Starter organization](https://github.com/ngstarter), the purpose is to provide various useful extensions for this starter, **check it out!**
+- If you have idea for extensions, please email me (antonybudianto@gmail.com) and if it's good, I'll create the repo and publish it
 
 ## Coming soon
 - Regular update
