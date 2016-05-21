@@ -19,7 +19,7 @@ Serve the application in development mode
 Serve the application in production mode
  - It'll cleanup previous build folder
  - Compile all `*.ts`
- - Run SystemJS Builder to bundle the `app/boot.js` into `build/app/boot.js` and **uglify** it
+ - Run SystemJS Builder/Webpack to bundle the `app/main.js` into `build/app/bundle.js` and **uglify** it
  - Copy fonts in node modules to build folder
  - Remove unused script reference since it's already bundled in `build/app/boot.js`
  - Copy all `*.html` in `app` folder, then start `live-server`.   
@@ -92,11 +92,11 @@ Run the unit test task:
 ### `gulp build`
 Default to call `gulp build-sjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no `live-server`
 
-### `gulp build-sjs`   
-Create application production bundle using [SystemJS Builder](https://github.com/systemjs/builder)
-
 ### `gulp build-assets`   
 Prepare assets minification. Get called by `gulp build-sjs`.   
+
+By default, the starter uses [SystemJS extension](https://github.com/ngstarter/ngstarter-systemjs-tasks) to bundle your app.
+You can swap to [Webpack extension](https://github.com/ngstarter/ngstarter-webpack-tasks) if you like it better.
 
 
 ## Clean
