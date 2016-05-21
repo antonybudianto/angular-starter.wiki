@@ -32,6 +32,7 @@ Compile `main.scss` file in `assets/styles` folder, you can add new `*.scss` fil
 Watch all SASS files `*.scss` in `assets/styles` folder, the changed file will be recompiled
 
 ### `gulp set-theme --name=<bootswatch-theme>`
+> Available at https://github.com/ngstarter
 Now you can change Bootswatch theme by calling this task and it will update the theme reference in `assets/styles/bootswatch.scss`
 
 ## TypeScript 
