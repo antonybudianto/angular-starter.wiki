@@ -1,5 +1,9 @@
 ### What is Starter Extensions?
-Extension can be a custom gulp tasks, config, or any things that can extends the new and existing Angular 2 Starter project. Extensions are available as [npm packages](https://www.npmjs.com/).
+Extensions can be a custom gulp tasks, config, or any things that can extends the starter features, be it new or existing Angular 2 Starter project.
+
+The idea is to separate the core starter with 3rd party integration, so the starter can be kept clean, small, and modular.
+
+Extensions are available as [npm packages](https://www.npmjs.com/).
 
 ### Where can I browse these extensions?
 Please visit https://github.com/ngstarter
