@@ -3,6 +3,7 @@
 
 ### Change your theme!
 > Using Bootswatch themes, thanks to [@kennyhyun](https://github.com/kennyhyun) 
+> Install the extension [here](https://github.com/ngstarter/ngstarter-bootswatch-tasks)
 
 <img src="http://i.giphy.com/3o7qDKg9yQ1lKRPyfu.gif" >
 
