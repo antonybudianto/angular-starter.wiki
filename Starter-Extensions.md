@@ -7,3 +7,4 @@ Please visit https://github.com/ngstarter
 ### Can I contribute to new extensions?
 Sure! Please email me (antonybudianto@gmail.com) the details of proposed extension.
 I'll review it and if approved, I'll create the repo and make you the repo's collaborator.
+I'll also handle the NPM publishing.
