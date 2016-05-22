@@ -59,7 +59,10 @@ The file name reflects to its purpose. You can also add new task file in this fo
 This folder contains your end-to-end (E2E) spec files `*.spec.ts` and page object files `*.ts`.
 
 ### `/test/test-helpers`
-This folder can be used to store test-related helper file like:
+This folder can be used to store helpers that's not included directly to Karma files, so it must be imported by the app.
+
+### `/test/test-helpers/global`
+This folder can be used to store helpers that included directly to Karma files, example:
 - Custom matcher for [Jasmine](http://jasmine.github.io/)
 - Mock-data files
 - 3rd party TypeScript typings `*.d.ts`
