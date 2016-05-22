@@ -4,6 +4,7 @@
 [/assets](#assets)   
 [/tasks](#tasks)   
 [/test](#test)   
+[/manual_typings](#manual_typings)    
 [/tmp :star:](#tmp)    
 [/build :star:](#build)    
 [/report :star:](#report)   
@@ -66,6 +67,9 @@ This folder can be used to store test-related helper file like:
 
 > Store the file with `*.ts` extension, and you can also store it within a folder too   
 > **Example:** `/test/test-helpers/mock-data/user.ts`
+
+## `/manual_typings`
+This folder can be used to store your own TypeScript definition files `*.d.ts`
 
 ## `/tmp`
 This folder is created when compiling TypeScript files, used to store compiled files and its sourcemaps
