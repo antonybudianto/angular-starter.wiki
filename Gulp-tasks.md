@@ -78,6 +78,8 @@ and `test-helper` folder
 Default to call `gulp unit-test` but does `clean-report` before that.   
 
 ### `gulp unit-test`   
+> add `-w` or `--watch` option for testing with watch mode
+
 Run the unit test task:   
  1. Lint and Compile all typescripts
  2. Start Karma server
