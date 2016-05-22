@@ -10,4 +10,4 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - If you have idea for extensions, please email me (antonybudianto@gmail.com) and if it's good, I'll create the repo and publish it
 
 ## Coming soon
-- Regular update
+- Use UMD bundles for development and production bundling (cut about ~150KB size!)
