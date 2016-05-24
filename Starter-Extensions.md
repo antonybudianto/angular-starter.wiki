@@ -9,6 +9,6 @@ Extensions are available as [npm packages](https://www.npmjs.com/).
 Please visit https://github.com/ngstarter
 
 ### Can I contribute to new extensions?
-Sure! Please email me (antonybudianto@gmail.com) the details of proposed extension.
+Sure! Please visit https://github.com/ngstarter/extension-ideas
 I'll review it and if approved, I'll create the repo and make you the repo's collaborator.
 I'll also handle the NPM publishing.
