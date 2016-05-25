@@ -10,3 +10,6 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - If you have idea for extensions, please email me (antonybudianto@gmail.com) and if it's good, I'll create the repo and publish it
 - Use UMD bundles for faster development and production bundling (cut about ~170KB size!)
   - Before (746KB), After (576KB)
+
+## Coming soon
+- New directory structure
