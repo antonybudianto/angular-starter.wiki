@@ -12,4 +12,4 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
   - Even smaller with Gzip, [try it out](https://github.com/ngstarter/ngstarter-gzip-tasks)
 
 ## Coming soon
-- New directory structure
+- Sourcemap in browser
