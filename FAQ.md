@@ -19,4 +19,4 @@ Try to remove `/typings` folder and run `typings install`, this happens when run
 // example
 import {filter} from 'lodash';
 ```
-- and add the name in this [config file](https://github.com/antonybudianto/angular2-starter/blob/master/systemjs.conf.js#L6), and the rest will be handled by SystemJS and its builder
+- and add the name in this [config file](https://github.com/antonybudianto/angular2-starter/blob/master/src/systemjs.conf.js), and the rest will be handled by SystemJS and its builder
