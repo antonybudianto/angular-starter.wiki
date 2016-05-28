@@ -1,3 +1,3 @@
 Here are some TODOs to improve the starter:
-- [ ] Run E2E on travis
+- [ ] Enforce Angular official guideline
 - [ ] Build more Starter Extensions
