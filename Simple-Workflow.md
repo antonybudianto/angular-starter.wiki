@@ -15,7 +15,7 @@ Now all front-end packages should be installed using [npm](https://www.npmjs.com
 - You can include the link references in `index.html` within `app:css` tag
 ```html
 <!-- app:css -->
-<link rel="stylesheet" href="node_modules/.../main.css">
+<link rel="stylesheet" href="../node_modules/.../main.css">
 <!-- endinject -->
 ```
 
