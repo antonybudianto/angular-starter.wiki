@@ -6,7 +6,7 @@ Clone is only for collaborators since they need `.git` history.
 Download from [releases](https://github.com/antonybudianto/angular2-starter/releases) page is highly recommended.
 
 ### Is it production ready?
-The starter is ready for production bundling using either SystemJS or Webpack, but Angular 2 is still in **RC** phase, thus any unexpected changes may occur. 
+The starter is ready for production bundling using either SystemJS or Webpack, but Angular 2 is still in **RC** phase, thus any unexpected changes may occur. I'm recommending to use it for production when it's stable. 
 
 ### Module `lodash` or else not found
 Try to run `typings install` and try to compile again, don't forget to check the module usage/exports.
