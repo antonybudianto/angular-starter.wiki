@@ -1,1 +1,1 @@
-Support this starter by sharing it to your friends, giving stars, or pull requests! :smile: 
+**Support** this starter by sharing it to your friends, giving **stars**, or pull requests! :smile: 
