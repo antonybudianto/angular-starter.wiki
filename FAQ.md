@@ -3,6 +3,8 @@ Simple.
 Download is for general purpose use.
 Clone is only for collaborators since they need `.git` history.
 
+Download from [releases](https://github.com/antonybudianto/angular2-starter/releases) page is highly recommended.
+
 ### Module `lodash` or else not found
 Try to run `typings install` and try to compile again, don't forget to check the module usage/exports.
 Most likely you run `npm install` with `--ignore-scripts` argument, that's why it's skipped.
