@@ -10,6 +10,3 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - Use UMD bundles for faster development and production bundling (cut about ~170KB size!)
   - Before (746KB), After (576KB)
   - Even smaller with Gzip, [try it out](https://github.com/ngstarter/ngstarter-gzip-tasks)
-
-## Coming soon
-- Sourcemap in browser
