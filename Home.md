@@ -11,4 +11,4 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - Introducing new dedicated [Angular Starter organization](https://github.com/ngstarter), the purpose is to provide various useful extensions for this starter, **check it out!**
 - Use UMD bundles for faster development and production bundling (cut about ~170KB size!)
   - Before (746KB), After (576KB)
-  - Even smaller with Gzip, [try it out](https://github.com/ngstarter/ngstarter-gzip-tasks)
+  - Even smaller with Gzip, [try it out](https://github.com/ngstarter/gzip-extension)
