@@ -3,7 +3,7 @@ Extensions can be a custom gulp tasks, config, or any things that can extends th
 
 The idea is to separate the core starter with 3rd party integration, so the starter can be kept clean, small, and modular.
 
-Extensions are available as [npm packages](https://www.npmjs.com/).
+Extensions are available as [npm packages](https://www.npmjs.com/) or you can simply copy them to your starter directly if you feel like to custom it further.
 
 ### Where can I browse these extensions?
 Please visit https://github.com/ngstarter
