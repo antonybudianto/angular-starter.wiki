@@ -1,4 +1,4 @@
-Here are some TODOs to improve the starter:
+Here are some TODOs to improve the starter, you're free to send PR for these:
 - [ ] Enforce Angular official guideline
 - [ ] Build more Starter Extensions
 - [ ] Refactor hardcode https://github.com/antonybudianto/angular2-starter/commit/93fdb93b8ac412aa6a8763170f634825c6f7ca9c#diff-594610163a7f843a26135367475adf65R66
