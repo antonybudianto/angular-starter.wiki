@@ -1,4 +1,5 @@
 Here are some TODOs to improve the starter, you're welcomed to send PR for these:
+- [ ] Update New Router v3
 - [ ] Enforce Angular [official styleguide](https://angular.io/docs/ts/latest/guide/style-guide.html)
 - [ ] Build more Starter Extensions
 - [ ] Use jumbotron on home screen
