@@ -1,7 +1,7 @@
 ### Clone or download the starter?
 Simple. 
-Clone is only for collaborators since they need `.git` history.
-Download is for general purpose use.
+**Clone** is only for collaborators since they need `.git` history, or you need specific branch.
+**Download** is for general purpose use.
 
 Download from [releases](https://github.com/antonybudianto/angular2-starter/releases) page is highly recommended.
 
@@ -18,4 +18,4 @@ The starter is ready for production bundling using either SystemJS or Webpack, b
 import {filter} from 'lodash';
 ```
 - and add the name in [systemjs config file](https://github.com/antonybudianto/angular2-starter/blob/master/src/systemjs.conf.js), and the rest will be handled by SystemJS and its builder
-- also add the name in [karma config file](https://github.com/antonybudianto/angular2-starter/blob/master/karma.conf.js#L12)
+- also add the name in [karma config file](https://github.com/antonybudianto/angular2-starter/blob/master/karma.conf.js#L3)
