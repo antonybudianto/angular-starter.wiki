@@ -88,10 +88,10 @@ Run the unit test task:
 
 ## Build
 ### `gulp build`
-Default to call `gulp build-sjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no `live-server`
+Default to call `gulp build-sjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no serving
 
 ### `gulp build-assets`   
-Prepare assets minification. Get called by `gulp build-sjs`.   
+Prepare assets minification. Get called by `gulp build`.   
 
 By default, the starter uses [SystemJS extension](https://github.com/ngstarter/ngstarter-systemjs-tasks) to bundle your app.
 You can swap to [Webpack extension](https://github.com/ngstarter/ngstarter-webpack-tasks) if you like it better.
@@ -117,4 +117,4 @@ Run all cleaning TS tasks
 Clean only all compiled TS in `app` folder   
 
 ### `gulp clean-ts-test`   
-Clean only all compiled spec TS and in `app`, `test/e2e`, and `test/test-helpers` folder
+Clean only all compiled spec TS and in `app`, `src/test/e2e`, and `src/test/test-helpers` folder
