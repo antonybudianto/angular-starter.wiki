@@ -14,4 +14,4 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
   - Even smaller with Gzip, [try it out](https://github.com/ngstarter/gzip-extension)
 
 ## Coming soon
-- Angular 2 rc.2 (preview at `new-router` branch)
+- Angular 2 rc.2 (preview at `new-router` branch, pending due to missing router/testing module)
