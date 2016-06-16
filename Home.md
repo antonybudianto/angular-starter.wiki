@@ -2,7 +2,16 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## Angular 2 Information
-[![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore)
+| | |
+|-----------------|-------------------|
+|**@angular/core**| ![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg) |
+|**@angular/common**| ![npm version](https://badge.fury.io/js/%40angular%2Fcommon.svg) |
+|**@angular/compiler**| ![npm version](https://badge.fury.io/js/%40angular%2Fcompiler.svg) |
+|**@angular/forms**| ![npm version](https://badge.fury.io/js/%40angular%2Fforms.svg) |
+|**@angular/http**| ![npm version](https://badge.fury.io/js/%40angular%2Fhttp.svg) |
+|**@angular/platform-browser**| ![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser.svg) |
+|**@angular/platform-browser-dynamic**| ![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser-dynamic.svg) |
+|**@angular/router**| ![npm version](https://badge.fury.io/js/%40angular%2Frouter.svg) |
 
 [Angular Weekly Meeting Docs](https://docs.google.com/document/d/150lerb1LmNLuau_a_EznPV1I1UHMTbEl61t4hZ7ZpS0/edit)
 
