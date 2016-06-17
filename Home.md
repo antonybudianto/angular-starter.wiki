@@ -24,3 +24,4 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 
 ## Coming soon
 - Angular 2 rc.2 (preview at `new-router` branch, pending due to missing router/testing module)
+- Be ready for more tidy config in Starter RC 3!
