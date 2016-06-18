@@ -16,8 +16,5 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 [Angular Weekly Meeting Docs](https://docs.google.com/document/d/150lerb1LmNLuau_a_EznPV1I1UHMTbEl61t4hZ7ZpS0/edit)
 
 ## News
-- Release Candidate (**2.0.0-rc.2**) ready!
-
-## Coming soon
-- Angular 2 rc.2 (preview at `new-router` branch, pending due to missing router/testing module)
-- Be ready for more tidy config in Starter RC 3!
+- Angular 2 Starter RC 3 Released!
+  - Release Candidate (**2.0.0-rc.2**) ready!
