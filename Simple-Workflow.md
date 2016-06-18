@@ -9,7 +9,7 @@ Whatever file you change, the browser will reload automatically! :+1:
 ## I want to add front-end packages...
 Now all front-end packages should be installed using [npm](https://www.npmjs.com/)
 ### JavaScript/TypeScript packages
-- Follow this [instruction](https://github.com/antonybudianto/angular2-starter/wiki/FAQ/_edit#adding-new-js-libraries-like-lodash-etc-from-npm)
+- Follow this [instruction](https://github.com/antonybudianto/angular2-starter/wiki/FAQ#adding-new-js-libraries-like-lodash-etc-from-npm)
 
 ### CSS packages
 - You can include the link references in `index.html` within `app:css` tag
