@@ -16,11 +16,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 [Angular Weekly Meeting Docs](https://docs.google.com/document/d/150lerb1LmNLuau_a_EznPV1I1UHMTbEl61t4hZ7ZpS0/edit)
 
 ## News
-- Release Candidate (**2.0.0-rc.1**) ready!
-- Introducing new dedicated [Angular Starter organization](https://github.com/ngstarter), the purpose is to provide various useful extensions for this starter, **check it out!**
-- Use UMD bundles for faster development and production bundling (cut about ~170KB size!)
-  - Before (746KB), After (576KB)
-  - Even smaller with Gzip, [try it out](https://github.com/ngstarter/gzip-extension)
+- Release Candidate (**2.0.0-rc.2**) ready!
 
 ## Coming soon
 - Angular 2 rc.2 (preview at `new-router` branch, pending due to missing router/testing module)
