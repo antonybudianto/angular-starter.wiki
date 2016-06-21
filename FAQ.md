@@ -1,3 +1,6 @@
+### Angular CLI ?
+I'd recommend trying https://github.com/angular/angular-cli too, the most important thing is you understand the tooling and chore
+
 ### Clone or download the starter?
 Simple. 
 **Clone** is only for collaborators since they need `.git` history, or you need specific branch.
