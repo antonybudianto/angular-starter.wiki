@@ -1,5 +1,5 @@
 ### Angular CLI ?
-I'd recommend trying https://github.com/angular/angular-cli too, the most important thing is you understand the tooling and chore
+I'd recommend trying https://github.com/angular/angular-cli too, the most important thing is you understand the tooling, and how to update the config.
 
 ### Clone or download the starter?
 Simple. 
