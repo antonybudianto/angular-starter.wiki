@@ -16,4 +16,5 @@ to make sure the process run smoothly, I'd like you to follow these guidelines:
 * Always include the unit test
 
 ## Submitting Issues
+* We only process bugs and features**, for problem/question please ask on www.stackoverflow.com
 * You can see the guidelines in the issue message body when creating it
