@@ -3,6 +3,7 @@ It's very welcomed for you to contribute to this starter by sending a pull reque
 to make sure the process run smoothly, I'd like you to follow these guidelines:
 
 ### General
+* We **don't** accept strong opinionated requests, though we will consider it for extension instead
 * Please rebase your branch against the current master
 * Make sure you have the latest dependencies installed by running `npm install` before
 * All tests must passed, and not lowering coverage percentage
