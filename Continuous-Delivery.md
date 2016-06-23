@@ -4,12 +4,15 @@ The starter supports Continuous delivery pipeline by:
 - Build the production ready artifact
 
 ## Getting started
-1. You can run `npm install --production` on your CI server 
-   
-2. Then run 
+1. Install global gulp CLI (only once)
+
    ```bash
    npm i -g gulp
    ```
+2. You can run
+   ```bash
+   npm install --production
+   ``` 
 
 3. Finally run the build tasks
    ```bash
