@@ -1,4 +1,5 @@
-1. You can run `npm install --production` on your CI server (you don't need `--production` when `NODE_ENV` set to `production`)
+1. You can run `npm install --production` on your CI server 
+   
 2. Then run 
    ```bash
    npm i -g gulp
@@ -10,3 +11,5 @@
    ```
 
 4. Now you can get the artifact in `build` folder and process it further (scan, delivery, and etc.)
+
+> You don't need `--production` when `NODE_ENV` set to `production`
