@@ -16,5 +16,5 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 [Angular Weekly Meeting Docs](https://docs.google.com/document/d/150lerb1LmNLuau_a_EznPV1I1UHMTbEl61t4hZ7ZpS0/edit)
 
 ## News
-- [Angular 2 Starter RC 3 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.3)
-  - Including **2.0.0-rc.2** update
+- [Angular 2 Starter RC 3.1 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.3)
+  - Including **2.0.0-rc.3** update
