@@ -9,6 +9,7 @@
    ```bash
    gulp build
    ```
+   It will run the unit tests and if all passed, it will create the report and the artifact
 
 4. Now you can get the artifact in `build` folder and process it further (scan, delivery, and etc.)
 
