@@ -9,7 +9,7 @@ The starter supports Continuous delivery pipeline by:
    ```bash
    npm i -g gulp
    ```
-2. You can run
+2. Install packages needed for production build
    ```bash
    npm install --production
    ``` 
