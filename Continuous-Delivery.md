@@ -21,7 +21,7 @@ The starter supports Continuous delivery pipeline by:
    ```
    It will run unit tests and if all passed, it will create the report and the artifact
 
-5. Now you can get the artifact in `build` folder and process it further (scan, delivery, and etc.)
+5. Now you can get the artifact in `build` folder and process it further (scan, delivery, deploy and etc.)
 
 
 > You don't need `--production` when `NODE_ENV` set to `production`
