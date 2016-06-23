@@ -1,3 +1,8 @@
+The starter supports Continuous delivery pipeline by:
+- Installing only needed dependencies so it's faster and efficient
+- Run linting and unit test and will fail the build if one test failed
+- Build the production ready artifact
+
 1. You can run `npm install --production` on your CI server 
    
 2. Then run 
