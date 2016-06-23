@@ -13,4 +13,8 @@
 
 4. Now you can get the artifact in `build` folder and process it further (scan, delivery, and etc.)
 
+
+## Recommendation
+- Use [gzip extension](https://github.com/ngstarter/gzip-extension) to compress your static assets
+
 > You don't need `--production` when `NODE_ENV` set to `production`
