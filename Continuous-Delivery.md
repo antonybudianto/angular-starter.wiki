@@ -1,0 +1,12 @@
+1. You can run `npm install --production` on your CI server (you don't need `--production` when `NODE_ENV` set to `production`)
+2. Then run 
+   ```bash
+   npm i -g gulp
+   ```
+
+3. Finally run the build tasks
+   ```bash
+   gulp build
+   ```
+
+4. Now you can get the artifact in `build` folder and process it further (scan, delivery, and etc.)
