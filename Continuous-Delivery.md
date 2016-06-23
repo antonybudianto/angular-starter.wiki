@@ -3,6 +3,7 @@ The starter supports Continuous delivery pipeline by:
 - Run linting and unit test and will fail the build if one test failed
 - Build the production ready artifact
 
+## Getting started
 1. You can run `npm install --production` on your CI server 
    
 2. Then run 
