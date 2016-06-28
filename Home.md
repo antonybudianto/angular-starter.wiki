@@ -7,6 +7,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 |**@angular/core**| [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore) |
 |**@angular/common**| [![npm version](https://badge.fury.io/js/%40angular%2Fcommon.svg)](https://badge.fury.io/js/%40angular%2Fcommon) |
 |**@angular/compiler**| [![npm version](https://badge.fury.io/js/%40angular%2Fcompiler.svg)](https://badge.fury.io/js/%40angular%2Fcompiler) |
+|**@angular/compiler-cli**| [![npm version](https://badge.fury.io/js/%40angular%2Fcompiler-cli.svg)](https://badge.fury.io/js/%40angular%2Fcompiler-cli) |
 |**@angular/forms**| [![npm version](https://badge.fury.io/js/%40angular%2Fforms.svg)](https://badge.fury.io/js/%40angular%2Fforms) |
 |**@angular/http**| [![npm version](https://badge.fury.io/js/%40angular%2Fhttp.svg)](https://badge.fury.io/js/%40angular%2Fhttp) |
 |**@angular/platform-browser**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser.svg)](https://badge.fury.io/js/%40angular%2Fplatform-browser) |
