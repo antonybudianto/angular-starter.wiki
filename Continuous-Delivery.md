@@ -31,4 +31,5 @@ ___
 
 ## Recommendation
 - Adjust your dependencies according to your project needs, so it can boost install time during build process
+  - Moves all packages used only during development to `devDependencies`
 - Use [gzip extension](https://github.com/ngstarter/gzip-extension) to compress your static assets
