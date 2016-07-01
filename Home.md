@@ -17,6 +17,6 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 [Angular Weekly Meeting Docs](https://docs.google.com/document/d/150lerb1LmNLuau_a_EznPV1I1UHMTbEl61t4hZ7ZpS0/edit)
 
 ## News
-- New router alpha 8 has an issue where router cannot be created for testing purpose, but it's [fixed there](https://github.com/angular/angular/commit/3784696b9e5bf3709558be0f2766a82af2e032b1). Holding this off until good release (new beta router this week!) and RC 4 or 5
+- RC 4 update soon!
 - [Angular 2 Starter RC 3.1 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.3)
   - Including **2.0.0-rc.3** update
