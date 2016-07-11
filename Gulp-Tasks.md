@@ -88,10 +88,10 @@ Run the unit test task:
 
 ## Build
 ### `gulp build`
-Default to call `gulp build-sjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no serving
+Default to call `gulp build-systemjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no serving
 
 ### `gulp build-assets`   
-Prepare assets minification. Get called by `gulp build`.   
+Prepare assets optimization. Get called by `gulp build`.   
 
 By default, the starter uses [SystemJS extension](https://github.com/ngstarter/ngstarter-systemjs-tasks) to bundle your app.
 You can swap to [Webpack extension](https://github.com/ngstarter/ngstarter-webpack-tasks) if you like it better.
