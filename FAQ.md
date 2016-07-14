@@ -11,6 +11,14 @@ Download from [releases](https://github.com/antonybudianto/angular2-starter/rele
 ### Is it production ready?
 The starter is ready for production bundling using either SystemJS or Webpack, but Angular 2 is still in **RC** phase, thus any unexpected changes may occur. I'm recommending to use it for production when it's stable. 
 
+###  Adding CSS packages
+- You can include the link references in `index.html` within `app:css` tag
+```html
+<!-- app:css -->
+<link rel="stylesheet" href="../node_modules/.../main.css">
+<!-- endinject -->
+```
+
 ### Adding new JS libraries like lodash, etc from npm
 - Just do `npm install --save <package-name>`
 - Look for the package typings and do `typings install <package-name> --save`, 
