@@ -20,7 +20,7 @@ The starter supports Continuous integration and delivery pipeline by:
 
 
 > - You don't need `--production` when `NODE_ENV` set to `production`
-> - If either `--production` and `NODE_ENV = production` is specified, then npm will install all dependencies including unneeded development dependencies!
+> - If neither `--production` and `NODE_ENV = production` is specified, then npm will install all dependencies including unneeded development dependencies!
 
 ___
 
