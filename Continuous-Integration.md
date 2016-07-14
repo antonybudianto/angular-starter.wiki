@@ -4,7 +4,7 @@ The starter supports Continuous integration and delivery pipeline by:
 - Build the production ready artifact
 
 ## Getting started
-1. Clone your project repository and change directory to there
+1. Clone or pull your project repository and change directory to there
 2. Install packages needed for production build
    ```bash
    npm install --production
@@ -14,12 +14,13 @@ The starter supports Continuous integration and delivery pipeline by:
    ```bash
    npm run build
    ```
-   It will run unit tests and if all passed, it will create the report and the artifact
+   It will run unit tests and if all passed, it will create the `report` folder and the artifact
 
 4. Now you can get the artifact in `build` folder and process it further (scan, delivery, deploy and etc.)
 
 
-> You don't need `--production` when `NODE_ENV` set to `production`
+> - You don't need `--production` when `NODE_ENV` set to `production`
+> - If either `--production` and `NODE_ENV = production` is specified, then npm will install all dependencies including unneeded development dependencies!
 
 ___
 
