@@ -1,4 +1,4 @@
-The starter supports Continuous delivery pipeline by:
+The starter supports Continuous integration and delivery pipeline by:
 - Installing only needed dependencies so it's faster and efficient
 - Run linting and unit test and will fail the build if one test failed
 - Build the production ready artifact
