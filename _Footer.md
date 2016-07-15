@@ -1,1 +1,1 @@
-This starter may not fit for your workflow, since it's made for general one and a bit opinionated. Therefore you can always fork and custom it to fit your workflow
+This starter may not fit for your workflow, since it's a bit opinionated. Therefore you can always fork and custom it to fit your workflow
