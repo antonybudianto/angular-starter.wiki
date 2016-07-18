@@ -17,5 +17,5 @@ to make sure the process run smoothly, I'd like you to follow these guidelines:
 
 ## Submitting Issues
 * We **only** process starter bugs and features, for problem/question please ask on [StackOverflow](https://stackoverflow.com)
-* We won't process issues if not following given template
+* We won't process issues if not following given template **unless** it's a feature proposal
 * You can see the guidelines in the issue message body when creating it
