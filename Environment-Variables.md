@@ -1,4 +1,9 @@
-As a developer who works with many environments, like local machine, your friend's machine, staging, QA, or production, you need to make sure that changing settings won't breaks other environments.
+As a developer who works with many environments, like local machine, your friend's machine, staging, QA, or production, you need to make sure that changing settings won't breaks other environments. The usual way is to have environment variables which varies between environments.
+
+The usual use cases:
+- staging server uses `stag-api.domain.com` where production server uses `api.domain.com`
+- my local machine uses `localhost` where my workmate's machine uses `api.domain.dev`
+- PORT differences
 
 The starter supports file-based and strong-typed environment variables
 
