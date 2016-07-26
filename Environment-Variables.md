@@ -11,5 +11,4 @@ The starter supports file-based environment variables
 ### 💡 Tips
 - You can directly change `src/app/shared/constant/env.ts` file for fast update and response in development
 - Store the production version of `env.json` and copy it to the project root before `npm run build`
-
-> Both `env.json` and `src/app/shared/constant/env.ts` are git-ignored so changing them won't affect other environments.
+- Both `env.json` and `src/app/shared/constant/env.ts` are git-ignored so changing them won't affect other environments.
