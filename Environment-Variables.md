@@ -1,4 +1,4 @@
-The starter supports file-based environment variables
+The starter supports file-based and strong-typed environment variables
 
 ### ❔ How it works
 It works by reading your `env.json` located at project root and transforming it into a TypeScript file that exports a **const** so you can import it into your application.
