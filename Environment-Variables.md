@@ -1,4 +1,4 @@
-As a developer who works with many environments, like local machine, your friend's machine, staging, QA, or production, each environment have their own specific settings and you don't want the settings to be commited to source control and breaks other environments.
+As a developer who works with many environments, like local machine, your friend's machine, staging, QA, or production, you need to make sure that changing settings won't breaks other environments.
 
 The starter supports file-based and strong-typed environment variables
 
