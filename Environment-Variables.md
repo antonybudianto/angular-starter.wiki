@@ -5,8 +5,9 @@ The starter supports file-based environment variables
    - The key can be optional
    - The key types must be **valid JSON data types**
 2. Create `env.json` file at project root and add your env key-value pairs there.
+   - The key must matches the env interface defined in step 1, *unless* it's an optional key
 3. Now, every transpilation will generate a new `src/app/shared/constant/env.ts` and
-   you can import it to your application
+   you can import it to your application, or you can run it manually by running `npm run env`
 
 ### 💡 Tips
 - You can directly change `src/app/shared/constant/env.ts` file for fast update and response in development
