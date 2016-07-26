@@ -1,5 +1,8 @@
 The starter supports file-based environment variables
 
+### ❔ How it works
+It works by reading your `env.json` located at project root and transforming it into a TypeScript file that exports a **const** so you can import it into your application.
+
 ### ℹ️ How to use
 1. Define your app env interface in `src/app/shared/constant/env.model.ts`
    - The key can be optional
