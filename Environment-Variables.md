@@ -16,3 +16,6 @@ It works by reading your `env.json` located at project root and transforming it 
 - You can directly change `src/app/shared/constant/env.ts` file for fast update and response in development
 - Store the production version of `env.json` on server and copy it to the project root before `npm run build`
 - Both `env.json` and `src/app/shared/constant/env.ts` are git-ignored so changing them won't affect other environments.
+
+### ⚠️ Warning
+- Since this is **client-side** environment variables, **DON'T STORE** SENSITIVE INFORMATION like your api tokens, secret keys, or other variables that should be kept secret on **server-side**
