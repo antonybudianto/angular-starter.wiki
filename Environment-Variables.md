@@ -17,7 +17,8 @@ It works by reading your `env.json` located at project root and transforming it 
 2. Create `env.json` file at project root and add your env key-value pairs there.
    - The key must matches the env interface defined in step 1, *unless* it's an optional key
 3. Now, every transpilation will generate a new `src/app/shared/constant/env.ts` and
-   you can import it to your application, or you can run it manually by running `npm run env`
+   you can import it to your application
+4. You also can generate it manually by running `npm run env`
 
 ### 💡 Tips
 - You can directly update generated `src/app/shared/constant/env.ts` file for fast update and response in development
