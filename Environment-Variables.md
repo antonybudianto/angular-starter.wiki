@@ -28,4 +28,6 @@ It works by reading your `env.json` located at project root and transforming it 
 ### ⚠️ Warning
 - Since this is **client-side** environment variables, **DON'T STORE** SENSITIVE INFORMATION like your api tokens, secret keys, or other variables that should be kept secret on **server-side**
 
+____
+
 > Environment variable feature is optional, you can do so by emptying the AppEnv interface so you don't need to have `env.json` at all
