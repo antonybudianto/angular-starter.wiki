@@ -13,7 +13,7 @@ It works by reading your `env.json` located at project root and transforming it 
 ### ℹ️ How to use
 1. Define your app env interface in `src/app/shared/constant/env.model.ts`
    - The key can be optional
-   - The key types must be **valid JSON data types**
+   - The key types must be [**valid JSON data types**](http://www.json.org/)
 2. Create `env.json` file at project root and add your env key-value pairs there.
    - The key must matches the env interface defined in step 1, *unless* it's an optional key
 3. Now, every transpilation will generate a new `src/app/shared/constant/env.ts` and
