@@ -19,6 +19,7 @@ It works by reading your `env.json` located at project root and transforming it 
 3. Now, every transpilation will generate a new `src/app/shared/constant/env.ts` and
    you can import it to your application
    - You also can generate it manually by running `npm run env`
+4. Access the env in `CONSTANT.ENV` from `src/app/shared` module
 
 ### 💡 Tips
 - You can directly update generated `src/app/shared/constant/env.ts` file for fast update and response in development
