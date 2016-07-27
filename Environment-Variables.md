@@ -32,4 +32,4 @@ It works by reading your `env.json` located at project root and transforming it 
 
 ____
 
-> Environment variable feature is optional, you can do so by emptying the AppEnv interface so you don't need to have `env.json` at all
+> Environment variable feature is optional, you can do so by emptying the [AppEnv](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts) interface so you don't need to have `env.json` at all
