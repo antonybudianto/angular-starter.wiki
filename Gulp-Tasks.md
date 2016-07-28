@@ -91,7 +91,7 @@ Run the unit test task:
 Default to call `gulp build-systemjs` but run the testing before that. Same as `gulp serve-build` but only create the bundle, no serving
 
 ### `gulp env`
-Generate `src/app/shared/constant/env.ts` file from `env.json`
+Generate `src/app/shared/constant/env.ts` file from `env.json`. More details [here](https://github.com/antonybudianto/angular2-starter/wiki/Environment-Variables).
 
 ### `gulp build-assets`   
 Prepare assets optimization. Get called by `gulp build`.   
