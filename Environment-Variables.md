@@ -23,9 +23,9 @@ It works by reading your `env.json` located at project root and transforming it 
 
 ### 💡 Tips
 - You can directly update generated `src/app/shared/constant/env.ts` file for fast update and response in development
-- Store the production version of `env.json` on server/git and copy it to the project root before `npm run build`
+- It's up-to-you to commit production/staging/etc json files like `env.production.json` into source control since you cannot keep sensitive data in client-side anyway (see Warning section)
+- Before bundling using `npm run build`, copy `env.json` from server/git
 - When you update [`AppEnv`](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts) interface, you can update [`env.example.json`](https://github.com/antonybudianto/angular2-starter/blob/master/env.example.json) along so others can use as **quick template** for their environment
-- Both `env.json` and `src/app/shared/constant/env.ts` are git-ignored so changing them won't affect other environments.
 
 ### ⚠️ Warning
 - Since this is **client-side** environment variables, **DON'T STORE** SENSITIVE INFORMATION like your api tokens, secret keys, or other variables that should be kept secret on **server-side**
