@@ -24,7 +24,7 @@ It works by reading your `env.json` located at project root and transforming it 
 ### 💡 Tips
 - You can directly update generated `src/app/shared/constant/env.ts` file for fast update and response in development, of course you need to update env.json for permanent update
 - Bundling
-  - It's up-to-you to commit production/staging/etc json files like `env.production.json` into source control **OR** to keep it somewhere in the server/machine
+  - It's up-to-you to commit production/staging/etc json files like `env.production.json` into source control **OR** to keep it somewhere in the server/machine. First choice is favorable when you have limited/no server access
   - Before bundling using `npm run build`, copy `env.json` from server/repo
 - When you update [`AppEnv`](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts) interface, you can update [`env.example.json`](https://github.com/antonybudianto/angular2-starter/blob/master/env.example.json) along so others can use as **quick template** for their environment
 
