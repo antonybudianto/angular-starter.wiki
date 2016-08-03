@@ -11,11 +11,11 @@ The starter supports file-based and strong-typed environment variables
 It works by reading your `env.json` located at project root and transforming it into a TypeScript file that exports a **const** so you can import it into your application.
 
 ### ℹ️ Getting started
-1. **Define** your app env interface in [`src/app/shared/constant/env.model.ts`](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts)
+1. **Define** your `AppEnv` interface in [`src/app/shared/constant/env.model.ts`](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts)
    - The key can be optional
    - The key types must be [**valid JSON data types**](http://www.json.org/)
 2. **Create** `env.json` file at project root and add your env key-value pairs there.
-   - The key must matches the env interface defined in step 1, *unless* it's an optional key
+   - The key must matches the `AppEnv` interface defined in step 1, *unless* it's an optional key
 3. Now, every transpilation will **generate** a new `src/app/shared/constant/env.ts` and
    you can import it to your application
    - You also can generate it manually by running `npm run env`
@@ -33,7 +33,5 @@ It works by reading your `env.json` located at project root and transforming it 
 - This is why you **can** commit `env.<environment>.json` to source control since it should **only** contains non-sensitive environment values.
 
 ____
-
-> Environment variable feature is optional, you can do so by emptying the [AppEnv](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts) interface so you don't need to have `env.json` at all
 
 > `AppEnv` interface is optional, you can have weak/dynamic types instead. But it's **recommended** to have the interface so that we know what env vars used by app, thus we know what're to be supplied to `env.json`
