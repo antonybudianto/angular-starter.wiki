@@ -34,4 +34,4 @@ It works by reading your `env.json` located at project root and transforming it 
 
 ____
 
-> `AppEnv` interface is optional, you can have weak/dynamic types instead. But it's **recommended** to have the interface so that we know what env vars used by app, thus we know what're to be supplied to `env.json`
+> `AppEnv` interface is optional, you can have weak/dynamic types instead. But it's **recommended** to have the interface so that we know what env vars used by app, and what're to be supplied to `env.json`
