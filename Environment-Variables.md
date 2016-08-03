@@ -35,4 +35,5 @@ It works by reading your `env.json` located at project root and transforming it 
 ____
 
 > Environment variable feature is optional, you can do so by emptying the [AppEnv](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts) interface so you don't need to have `env.json` at all
+
 > `AppEnv` interface is optional, you can have weak/dynamic types instead. But it's **recommended** to have the interface so that we know what env vars used by app, thus we know what're to be supplied to `env.json`
