@@ -1,4 +1,4 @@
-As a developer who works with many environments, like local machine, your teammate's machine, staging, QA, or production, you need to make sure that changing settings won't breaks other environments. The usual way is to have environment variables which varies between environments.
+As a developer who works with many environments, like local machine, your teammate's machine, staging, QA, or production, you need to make sure that changing app config won't breaks other environments. The usual way is to have environment variables which varies between environments.
 
 The usual use cases:
 - Staging server uses `stag-api.domain.com` where Production server uses `api.domain.com`
