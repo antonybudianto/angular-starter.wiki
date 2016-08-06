@@ -12,7 +12,7 @@ The starter supports file-based and strong-typed environment variables
 ### ❔ How it works
 It works by reading your `env.json` located at project root and transforming it into a TypeScript file that exports a **const** so you can import it into your application.
 
-### Advantages
+### ⭐ Advantages
 - Independently managed by each environment, resulting Scalable environment config (No file that groups every environments)
 - Strong-typed environment variables
 
