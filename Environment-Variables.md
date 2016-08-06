@@ -14,6 +14,7 @@ It works by reading your `env.json` located at project root and transforming it 
 
 ### ⭐ Advantages
 - Independently managed by each environment, resulting Scalable environment config (No file that groups every environments)
+- Using JSON file as it's *language-independent* data format
 - Strong-typed environment variables
 
 ### ℹ️ Getting started
