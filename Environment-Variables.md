@@ -13,7 +13,7 @@ The starter supports file-based and strong-typed environment variables
 It works by reading your `env.json` located at project root and transforming it into a TypeScript file that exports a **const** so you can import it into your application.
 
 ### ℹ️ Getting started
-1. **Define** your `AppEnv` interface in [`src/app/shared/constant/env.model.ts`](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts)
+1. **Define** your app's config at [`AppEnv` interface](https://github.com/antonybudianto/angular2-starter/blob/master/src/app/shared/constant/env.model.ts)
    - The key can be optional
    - The key types must be [**valid JSON data types**](http://www.json.org/)
 2. **Create** `env.json` file at project root and add your env key-value pairs there.
