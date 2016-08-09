@@ -2,9 +2,8 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- Updated to RC 4!
-- [Angular 2 Starter RC 3.1 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.3)
-  - Including **2.0.0-rc.3** update
+- [Angular 2 Starter RC 4 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.3)
+  - Including **2.0.0-rc.4** update
 
 
 ## Angular 2 Information
