@@ -17,6 +17,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 |**@angular/platform-browser**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser.svg)](https://badge.fury.io/js/%40angular%2Fplatform-browser) |
 |**@angular/platform-browser-dynamic**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser-dynamic.svg)](https://badge.fury.io/js/%40angular%2Fplatform-browser-dynamic) |
 |**@angular/router**| [![npm version](https://badge.fury.io/js/%40angular%2Frouter.svg)](https://badge.fury.io/js/%40angular%2Frouter) |
+|**@angular/upgrade**| [![npm version](https://badge.fury.io/js/%40angular%2Fupgrade.svg)](https://badge.fury.io/js/%40angular%2Fupgrade) |
 
 [Angular Weekly Meeting Docs](http://g.co/ng/weekly-notes)
 
