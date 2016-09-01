@@ -17,6 +17,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 |**@angular/http**| [![npm version](https://badge.fury.io/js/%40angular%2Fhttp.svg)](https://badge.fury.io/js/%40angular%2Fhttp) |
 |**@angular/platform-browser**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser.svg)](https://badge.fury.io/js/%40angular%2Fplatform-browser) |
 |**@angular/platform-browser-dynamic**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-browser-dynamic.svg)](https://badge.fury.io/js/%40angular%2Fplatform-browser-dynamic) |
+|**@angular/platform-server**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-server.svg)](https://badge.fury.io/js/%40angular%2Fplatform-server) |
 |**@angular/router**| [![npm version](https://badge.fury.io/js/%40angular%2Frouter.svg)](https://badge.fury.io/js/%40angular%2Frouter) |
 |**@angular/upgrade**| [![npm version](https://badge.fury.io/js/%40angular%2Fupgrade.svg)](https://badge.fury.io/js/%40angular%2Fupgrade) |
 
