@@ -2,7 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- Next starter release will be using Webpack 2 thus will be a **breaking change**, it will include AoT compilation
+- Next starter release will be using Webpack 2 (loader and bundler) thus will be a **breaking change**, it will include AoT compilation. SystemJS will be dropped due to having many issues.
 - Final release will be updated this week!
 - RC 7 is ready in branch!
 - Node 4 on travis may be dropped since official angular.io web states minimum Node v5
