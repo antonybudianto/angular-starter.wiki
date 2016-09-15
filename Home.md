@@ -2,7 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- Next starter release will be using Webpack 2 since it solved many problems, it will include AoT compilation
+- Next starter release will be using Webpack 2 thus will be a **breaking change**, it will include AoT compilation
 - Final release will be updated this week!
 - RC 7 is ready in branch!
 - Node 4 on travis may be dropped since official angular.io web states minimum Node v5
