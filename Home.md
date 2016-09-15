@@ -2,6 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
+- Final release will be updated this week!
 - RC 7 is ready in branch!
 - Node 4 on travis may be dropped since official angular.io web states minimum Node v5
 - AOT build is on the work with some upstream issue (both Angular and SystemJS)
