@@ -2,12 +2,10 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- Next starter release will be using Webpack 2 (loader and bundler) thus will be a **breaking change**, it will include AoT compilation. SystemJS will be dropped due to having many issues. Hope you understand.
+- The starter may not be maintained anymore to promote official [Angular CLI](https://github.com/angular/angular-cli)
 - Final release will be updated this week!
-- RC 7 is ready in branch!
 - Node 4 on travis may be dropped since official angular.io web states minimum Node v5
-- AOT build is on the work with some upstream issue (both Angular and SystemJS)
-- [Angular 2 Starter RC 6 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0-rc.6)
+- [Angular 2 Starter 1.0 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0)
 
 
 ## Angular 2 Information
