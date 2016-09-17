@@ -9,7 +9,7 @@ Simple.
 Download from [releases](https://github.com/antonybudianto/angular2-starter/releases) page is highly recommended.
 
 ### Is it production ready?
-The starter is ready for production bundling using either SystemJS or Webpack, but Angular 2 is still in **RC** phase, thus any unexpected changes may occur. I'm recommending to use it for production when it's stable. 
+The starter is ready for production bundling using either SystemJS or Webpack
 
 ###  Adding CSS packages
 - You can include the link references in `index.html` within `app:css` tag
