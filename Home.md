@@ -2,7 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- The starter may not be maintained anymore to promote official [Angular CLI](https://github.com/angular/angular-cli)
+- The starter may not be maintained anymore to promote the official [Angular CLI](https://github.com/angular/angular-cli)
 - [Known issue: AoT, Lazy load, tree shaking?](https://github.com/antonybudianto/angular2-starter/wiki/Known-Issues#no-lazy-loading-aot-compilation-tree-shaking)
 - Final release will be updated this week!
 - Node 4 on travis may be dropped since official angular.io web states minimum Node v5
