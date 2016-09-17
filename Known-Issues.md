@@ -1,3 +1,6 @@
+### No lazy loading, AoT compilation, Tree-shaking
+These features will be introduced in the next version of Starter, probably in new repo as it's a big switch to Webpack
+
 ### Karma stack trace on PhantomJS
 https://github.com/karma-runner/karma-jasmine/issues/120
 
