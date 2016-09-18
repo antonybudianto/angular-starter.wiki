@@ -2,7 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- ⚠️  This repo may not be maintained anymore to promote the official [Angular CLI](https://github.com/angular/angular-cli) and the coming soon new starter 2.0
+- ⚠️  This repo may not be maintained anymore to promote the official [Angular CLI](https://github.com/angular/angular-cli) and the [new starter 2.0.0-alpha.1](https://github.com/antonybudianto/angular-webpack-starter)
 - [Known issue: AoT, Lazy load, tree shaking?](https://github.com/antonybudianto/angular2-starter/wiki/Known-Issues#no-lazy-loading-aot-compilation-tree-shaking)
 - [Angular 2 Starter 1.0 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.0)
 
