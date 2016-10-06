@@ -31,4 +31,4 @@ The starter is ready for production bundling using either SystemJS or Webpack
     ```
 - and add the name in [systemjs config file](https://github.com/antonybudianto/angular2-starter/blob/master/src/systemjs.conf.js#L31), and specify how the package will be loaded, [for config reference](https://github.com/systemjs/systemjs/blob/master/docs/config-api.md#packages)
 
-- also add the name in [karma config file](https://github.com/antonybudianto/angular2-starter/blob/master/karma.conf.js#L3)
+- also add the name in [karma config file](https://github.com/antonybudianto/angular2-starter/blob/master/config/test/karma.conf.js#L7)
