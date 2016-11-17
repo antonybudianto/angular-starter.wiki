@@ -6,7 +6,7 @@ The reason why I decided to move:
 - SystemJS is not stable
 - Webpack can integrate AoT, lazy loading, and tree shaking at once seamlessly
 
-You can start migrate your app by copying the `src`  into the new repo clone.
+You can start migrate your app by copying the `src` into the new repo clone.
 
 If you prefer to stay, feel free to fork and maintain it.
 
