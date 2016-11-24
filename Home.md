@@ -2,8 +2,8 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- ⚠️  This repo may not be maintained anymore to promote the official [Angular CLI](https://github.com/angular/angular-cli) and the [new Angular Webpack Starter](https://github.com/antonybudianto/angular-webpack-starter)
-- Want to be collaborator? Contact me at antonybudianto@gmail.com
+- ⚠️  This repo may not be maintained anymore to promote the official [Angular CLI](https://github.com/angular/angular-cli) and the [new Angular Webpack Starter](https://github.com/antonybudianto/angular-webpack-starter), see [Migration to Webpack](https://github.com/antonybudianto/angular2-starter/wiki/Migration-to-Webpack)
+- Want to be a collaborator? Contact me at antonybudianto@gmail.com
 - [Angular 2 Starter 1.0.1 Released!](https://github.com/antonybudianto/angular2-starter/releases/tag/1.0.1)
 
 
