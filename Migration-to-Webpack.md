@@ -5,7 +5,7 @@ The reason why I decided to move:
   - example: new package needs to be configured and added to Karma serve list, no config at all using Webpack :smile: 
 - SystemJS is not stable
 - Webpack can integrate AoT, lazy loading, and tree shaking at once seamlessly
-- Angular CLI used and published `@ngtools/webpack` where we can use the same loader
+- Angular CLI used and published `@ngtools/webpack` where we can use with Webpack
 
 SystemJS is not entirely bad since its reload time is faster than Webpack (even with HMR), but Webpack may bring more features and stability.
 
