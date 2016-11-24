@@ -13,7 +13,7 @@ SystemJS is not entirely bad since its reload time is faster than Webpack (even 
 ### Moving forward
 You can start migrating your app by copying the `src` folder into the new repo clone, then adjust your dependencies.
 
-I'll still accepting pull requests, but may not looking into issues anymore.
+I'm still accepting pull requests, but may not looking into issues anymore.
 
 If you prefer to stay, feel free to fork and maintain it.
 
