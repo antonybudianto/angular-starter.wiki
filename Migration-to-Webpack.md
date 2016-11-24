@@ -1,10 +1,12 @@
-Now I've migrated the starter into Webpack, you can find it [here](https://github.com/antonybudianto/angular-webpack-starter). It's still Alpha preview, but it's already working good.
+Now I've migrated this starter into Webpack, you can find it [here](https://github.com/antonybudianto/angular-webpack-starter). It's on Beta stage and working good, will be finalized soon!
 
 The reason why I decided to move:
 - SystemJS configuration is too complicated
   - example: new package needs to be configured and added to Karma serve list, no config at all using Webpack :smile: 
 - SystemJS is not stable
 - Webpack can integrate AoT, lazy loading, and tree shaking at once seamlessly
+
+SystemJS is not entirely bad since its reload time is faster than Webpack (even with HMR), but Webpack may bring more features and stability.
 
 You can start migrate your app by copying the `src` into the new repo clone.
 
