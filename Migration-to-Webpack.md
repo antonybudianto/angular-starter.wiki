@@ -9,7 +9,7 @@ The reason why I decided to move:
 
 SystemJS is not entirely bad since its reload time is faster than Webpack (even with HMR), but Webpack may bring more features and stability.
 
-You can start migrate your app by copying the `src` into the new repo clone.
+You can start migrate your app by copying the `src` into the new repo clone, then adjust your dependencies.
 
 If you prefer to stay, feel free to fork and maintain it.
 
