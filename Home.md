@@ -1,4 +1,4 @@
-# Welcome to Angular 2 Starter Wiki!
+# Welcome to Angular Starter Wiki!
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
